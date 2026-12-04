@@ -1,0 +1,1 @@
+The file flixbox_app.dart is incomplete by design in this generated patch and must be replaced by the local coding agent.
